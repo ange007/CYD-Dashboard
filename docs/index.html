@@ -59,7 +59,8 @@ nav .inner {
   border: none; transition: opacity .15s, transform .1s;
 }
 .btn:hover { opacity: .88; transform: translateY(-1px); }
-.btn-primary { background: #3d7ed4; color: #fff; }
+.btn-primary { background: #2f6fc4; color: #fff; }
+.btn-primary:hover { color: #fff; } /* the global a:hover blue is unreadable on the button */
 .btn-secondary {
   background: transparent; color: #e8edf4;
   border: 1px solid #3a4a62;
@@ -68,7 +69,7 @@ esp-web-install-button { display: inline-flex; }
 esp-web-install-button button {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 12px 24px; border-radius: 8px; font-weight: 600;
-  font-size: 0.95rem; background: #22c55e; color: #fff;
+  font-size: 0.95rem; background: #15803d; color: #fff;
   border: none; cursor: pointer; transition: opacity .15s;
 }
 esp-web-install-button button:hover { opacity: .88; }
